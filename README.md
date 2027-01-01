@@ -20,6 +20,6 @@ The raw synthetic datasets (`consumers.csv` and `infrastructure.csv`) are exclud
 * Streamlit
 * Power BI *(upcoming)*
 
-## Team (Group 8)
+## Team
 Lekhana Shivasiddegowda · Nikhil Vasudevan Nair · Praise Chacko · Roshan Premkumar · Sheril Christina David Jonathan · Suhasini Shyamsunder Pillay
 
